@@ -1,1 +1,1 @@
-Welcome to the RPG-23310166 wiki!
+¡Bienvenido a la wiki de RPG-23310166!
